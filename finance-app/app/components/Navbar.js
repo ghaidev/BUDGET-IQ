@@ -47,7 +47,7 @@ const Navbar = () => {
           className="h-5 sm:h-7 lg:h-8"
         />
         <h3 className="hidden md:block text-white font-bold text-xs sm:text-base lg:text-lg">
-          BUDGETIQ
+          BUDGET-IQ
         </h3>
       </div>
 

@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import React, { useEffect, useState, useRef } from "react"
 import { Auth, db, storage } from "../config/firebase"
 import { onAuthStateChanged } from "firebase/auth"
@@ -204,7 +204,7 @@ const Dashboard = () => {
             </div>
           </div>
 
-          <input className="w-[80vw] sm:w-[300px] border border-white rounded-2xl p-1 mx-4 sm:mx-8 lg:ml-[110px]" value={emi} onChange={(e) => setEmi(e.target.value)} placeholder="Total monthly EMI's:" />
+          <input className="w-[80vw] sm:w-[300px] border border-white rounded-2xl p-1 mx-4 sm:mx-8 lg:ml-[110px]" value={emi} onChange={(e) => setEmi(e.target.value)} placeholder="Total monthly EMI&apos;s:" />
         </div>
 
         {hidesubmit && <button className="bg-blue-600 p-1 font-bold btn cursor-pointer px-2.5 rounded-lg ml-4 mt-4 sm:ml-8 lg:ml-[110px]" onClick={onSubmitdata}>Submit</button>}

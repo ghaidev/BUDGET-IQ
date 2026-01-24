@@ -43,7 +43,7 @@ const Page = () => {
           <input className='lg:w-[400px] w-[40vw] mt-[15px] p-2 pr-5 rounded-2xl border border-white   mx-auto' placeholder='Password:' type='password' onChange={(e) => setpassword(e.target.value)} value={password} />
           <button onClick={Login} className='lg:w-[400px] login cursor-pointer rounded-2xl border border-white bg-red-700 text-white p-2 w-[40vw] mt-[15px] md:text-[20px]'>Login</button>
           <Link href="/newaccount">
-            <p className='text-[8px] mt-[3px] sm:text-[15px] md:text-[17px]'>Don't have an account, create one</p>
+            <p className='text-[8px] mt-[3px] sm:text-[15px] md:text-[17px]'>Don&apos;t have an account, create one</p>
           </Link>
           <button onClick={google} className='lg:w-[400px] login border border-white cursor-pointer p-2 flex flex-row text-[15px] w-[40vw] text-black bg-white rounded-2xl mt-[10px]'><img className='rounded-2xl w-[25px] mx-auto' src="/google.png"/></button>
 

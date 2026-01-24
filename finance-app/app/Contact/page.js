@@ -1,9 +1,9 @@
-"use client"
+"use client";
 import React, { useState } from "react"
 import { db } from "../config/firebase"
 import { collection, addDoc } from "firebase/firestore"
 
-const page = () => {
+const Page = () => {
     const [phone1, setPhone1] = useState("")
     const [email2, setEmail2] = useState("")
     const [query, setQuery] = useState("")
@@ -71,4 +71,4 @@ const page = () => {
     )
 }
 
-export default page
+export default Page
