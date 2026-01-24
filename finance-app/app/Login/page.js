@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import React, { useState } from 'react'
 import { Auth, googleprovider } from '../config/firebase'
 import { signInWithEmailAndPassword, signInWithPopup } from "firebase/auth"
