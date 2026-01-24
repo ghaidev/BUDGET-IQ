@@ -1,7 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
-import Navbar from "./components/Navbar";
 
-import RegisterSW from "./RegisterSW"
+import Providers from "./providers"
+
 import "./globals.css";
 
 
@@ -26,8 +26,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <RegisterSW />
-        <Navbar/>
+        <Providers/>
        
         {children}
       </body>
