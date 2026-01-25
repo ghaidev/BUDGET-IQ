@@ -46,7 +46,7 @@ const Page = () => {
           <Link href="/newaccount">
             <p className='text-[8px] mt-[3px] sm:text-[15px] md:text-[17px]'>Don&apos;t have an account, create one</p>
           </Link>
-          <button onClick={google} className='lg:w-[400px] login border border-white cursor-pointer p-2 flex flex-row text-[15px] w-[40vw] text-black bg-white rounded-2xl mt-[10px]'><Image alt='login' className='rounded-2xl w-[25px] mx-auto' src="/google.png"/></button>
+          <button onClick={google} className='lg:w-[400px] login border border-white cursor-pointer p-2 flex flex-row text-[15px] w-[40vw] text-black bg-white rounded-2xl mt-[10px]'><Image width={25} height={25} alt='login' className='rounded-2xl w-[25px] mx-auto' src="/google.png"/></button>
 
         </div>
       </div>

@@ -173,7 +173,7 @@ const Dashboard = () => {
 
         {download &&
           <button onClick={downloadData}>
-            <Image alt="download_image" className="cursor-pointer absolute right-4 sm:right-6 top-4 sm:top-6" src="downloadBtn.png" width={50} />
+            <Image alt="download_image" className="cursor-pointer absolute right-4 sm:right-6 top-4 sm:top-6" src="/downloadBtn.png" width={50} height={50} />
           </button>
         }
 
@@ -194,7 +194,7 @@ const Dashboard = () => {
 
               <button onClick={() => setExpensetoggle(!expensetoggle)}>
                 <Image className={`ml-2 cursor-pointer mt-1 transform transition-transform duration-300 ease-in-out ${expensetoggle ? "rotate-180" : "rotate-0"
-                  }`} src="/down_arrow.png" width={20} />
+                  }`} src="/down_arrow.png" width={20} height={20} alt="popup_icon" />
               </button>
 
               <div className={`flex flex-col transition-all ${expensetoggle ? "max-h-96 opacity-100 mt-3" : "max-h-0 opacity-0"}`}>

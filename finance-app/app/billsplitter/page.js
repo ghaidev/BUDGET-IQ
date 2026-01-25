@@ -83,8 +83,8 @@ const page = () => {
           </h1>
           <button onClick={reset1} className="cursor-pointer">
             <Image alt="reset_bill_splitter"
-              src="reset.png"
-              width={25}
+              src="/reset.png"
+              width={25} height={25}
               className={`transform transition-transform duration-300 ${reset ? "rotate-180" : "rotate-0"}`}
             />
           </button>

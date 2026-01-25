@@ -46,6 +46,8 @@ const Navbar = () => {
           src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKD3t5fhBuyUWgDPYVAkiudH7KPxDlrje7_Q&s"
           alt="Budget_Manager"
           className="h-5 sm:h-7 lg:h-8"
+          width={38}
+          height={20}
         />
         <h3 className="hidden md:block text-white font-bold text-xs sm:text-base lg:text-lg">
           BUDGET-IQ

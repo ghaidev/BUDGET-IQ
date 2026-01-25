@@ -26,9 +26,9 @@ export default function Home() {
             <button className="button  cursor-pointer font-bold bg-green-400 p-1 pl-2 pr-2 rounded-2xl text-black border-2 border-amber-50" >Get started</button>
           </Link>
           <h2 className="font-bold mt-5 text-[20px] text-center">Get Insights in the form of Charts</h2>
-          <Image alt="barchartimage1" className="mt-5 border-2 border-white rounded-2xl m-auto" width={600} src="/photo.png" />
-          <Image alt="barchartimage2" className="mt-10  border-2 border-white rounded-2xl m-auto" width={600} src="/photo1.png" />
-          <Image alt="barchartimage3" className="mt-10  border-2 border-white rounded-2xl m-auto" width={400} src="/piechartphoto.png" />
+          <Image alt="barchartimage1" className="mt-5 border-2 border-white rounded-2xl m-auto" width={600} height={700} src="/photo.png" />
+          <Image alt="barchartimage2" className="mt-10  border-2 border-white rounded-2xl m-auto" width={600} height={700} src="/photo1.png" />
+          <Image alt="barchartimage3" className="mt-10  border-2 border-white rounded-2xl m-auto" width={400} height={500} src="/piechartphoto.png" />
         </div>
 
 
@@ -59,7 +59,7 @@ export default function Home() {
           </ul>
           <div className="items-center flex justify-center mt-[14px]">
             <Link href="/Emicalculator">
-              <button className="button  relative cursor-pointer font-bold bg-green-400 p-1 pl-2 pr-7 rounded-2xl text-black border-2 border-amber-50" ><img className="absolute right-1 top-[10px]" src="/RightArrow.png" width={18} />Try This</button>
+              <button className="button  relative cursor-pointer font-bold bg-green-400 p-1 pl-2 pr-7 rounded-2xl text-black border-2 border-amber-50" ><Image alt="emi_calculator" className="absolute right-1 top-[10px]" src="/RightArrow.png" width={18} height={18} />Try This</button>
             </Link>
           </div>
           <div className="bg-green-400 mt-[20px] h-[2px] w-full rounded-2xl"></div>
@@ -78,7 +78,7 @@ export default function Home() {
         <h6 className="text-center font-bold text-[18px]" >Use our in-built Bill-splitter now!</h6>
         <div className="items-center flex justify-center mt-[14px]">
           <Link href="/billsplitter">
-            <button className="button  relative cursor-pointer font-bold bg-green-400 p-1 pl-2 pr-7 rounded-2xl text-black border-2 border-amber-50" ><img className="absolute right-1 top-[10px]" src="/RightArrow.png" width={18} />Bill-splitter</button>
+            <button className="button  relative cursor-pointer font-bold bg-green-400 p-1 pl-2 pr-7 rounded-2xl text-black border-2 border-amber-50" ><Image alt="bill_splitter" className="absolute right-1 top-[10px]" src="/RightArrow.png" width={18} height={18} />Bill-splitter</button>
           </Link>
         </div>
 

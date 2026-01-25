@@ -84,7 +84,8 @@ const page = () => {
                         className="absolute top-3 right-4  sm:right-5">
                         <Image alt='reset_emi_calculator'
                             src="/reset.png"
-                            className={`w-[18px] sm:w-[25px] transition-transform duration-300 cursor-pointer ${resetbtn ? "rotate-180" : "rotate-0"}`} />
+                            width={18} height={18}
+                            className={`w-[18px] pt-1 sm:w-[25px] transition-transform duration-300 cursor-pointer ${resetbtn ? "rotate-180" : "rotate-0"}`} />
                     </button>
                     <div className='flex gap-[15px] mt-4 flex-col items-center '>
                         <input onChange={(e) => setPrincipal(e.target.value)} value={principal} placeholder="Principal Amount(₹):" className="md:w-[500px] mx-auto border border-white w-[60vw] p-2 rounded-2xl"></input>
