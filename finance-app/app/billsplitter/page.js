@@ -1,5 +1,6 @@
 "use client";
 import React, { useState } from "react"
+import Image from "next/image";
 
 const page = () => {
   const [total, setTotal] = useState("")
@@ -81,7 +82,7 @@ const page = () => {
             SPLIT YOUR BILL WITHIN SECONDS!
           </h1>
           <button onClick={reset1} className="cursor-pointer">
-            <img
+            <Image alt="reset_bill_splitter"
               src="reset.png"
               width={25}
               className={`transform transition-transform duration-300 ${reset ? "rotate-180" : "rotate-0"}`}

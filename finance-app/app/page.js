@@ -26,9 +26,9 @@ export default function Home() {
             <button className="button  cursor-pointer font-bold bg-green-400 p-1 pl-2 pr-2 rounded-2xl text-black border-2 border-amber-50" >Get started</button>
           </Link>
           <h2 className="font-bold mt-5 text-[20px] text-center">Get Insights in the form of Charts</h2>
-          <img className="mt-5 border-2 border-white rounded-2xl m-auto" width={600} src="/photo.png" />
-          <img className="mt-10  border-2 border-white rounded-2xl m-auto" width={600} src="/photo1.png" />
-          <img className="mt-10  border-2 border-white rounded-2xl m-auto" width={400} src="/piechartphoto.png" />
+          <Image alt="barchartimage1" className="mt-5 border-2 border-white rounded-2xl m-auto" width={600} src="/photo.png" />
+          <Image alt="barchartimage2" className="mt-10  border-2 border-white rounded-2xl m-auto" width={600} src="/photo1.png" />
+          <Image alt="barchartimage3" className="mt-10  border-2 border-white rounded-2xl m-auto" width={400} src="/piechartphoto.png" />
         </div>
 
 

@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { Auth } from '../config/firebase'
 import { createUserWithEmailAndPassword } from "firebase/auth"
 import { useRouter } from 'next/navigation'
-import Link from 'next/link'
+
 
 const page = () => {
   const [email, setemail] = useState("")

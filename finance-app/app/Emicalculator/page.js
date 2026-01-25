@@ -8,6 +8,7 @@ import {
     Tooltip,
     Legend
 } from "chart.js"
+import Image from 'next/image';
 
 ChartJS.register(ArcElement, Tooltip, Legend)
 
@@ -81,7 +82,7 @@ const page = () => {
                     <button
                         onClick={reset}
                         className="absolute top-3 right-4  sm:right-5">
-                        <img
+                        <Image alt='reset_emi_calculator'
                             src="/reset.png"
                             className={`w-[18px] sm:w-[25px] transition-transform duration-300 cursor-pointer ${resetbtn ? "rotate-180" : "rotate-0"}`} />
                     </button>

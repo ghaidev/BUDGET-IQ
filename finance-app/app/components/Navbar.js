@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { Auth } from '../config/firebase'
 import { onAuthStateChanged, signOut } from "firebase/auth"
+import Image from 'next/image';
 
 const Navbar = () => {
   const pathname = usePathname()
@@ -41,9 +42,9 @@ const Navbar = () => {
     ">
       {/* Logo */}
       <div className="flex items-center gap-2 flex-shrink-0">
-        <img
+        <Image
           src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKD3t5fhBuyUWgDPYVAkiudH7KPxDlrje7_Q&s"
-          alt="Budget Manager"
+          alt="Budget_Manager"
           className="h-5 sm:h-7 lg:h-8"
         />
         <h3 className="hidden md:block text-white font-bold text-xs sm:text-base lg:text-lg">

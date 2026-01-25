@@ -10,6 +10,7 @@ import { Chart as ChartJS, CategoryScale, LinearScale, BarElement, Title, Toolti
 import dynamic from "next/dynamic"
 import AiInsights from "../components/AiInsights"
 import { toPng } from "html-to-image"
+import Image from "next/image";
 
 ChartJS.register(CategoryScale, LinearScale, BarElement, Title, Tooltip, Legend, Colors)
 ChartJS.unregister(Colors)
@@ -172,7 +173,7 @@ const Dashboard = () => {
 
         {download &&
           <button onClick={downloadData}>
-            <img className="cursor-pointer absolute right-4 sm:right-6 top-4 sm:top-6" src="downloadBtn.png" width={50} />
+            <Image alt="download_image" className="cursor-pointer absolute right-4 sm:right-6 top-4 sm:top-6" src="downloadBtn.png" width={50} />
           </button>
         }
 
@@ -192,7 +193,7 @@ const Dashboard = () => {
               <input className="w-[80vw] sm:w-[300px] border border-white rounded-2xl p-1" value={expense} onChange={(e) => setExpense(e.target.value)} placeholder="Total monthly expense:" />
 
               <button onClick={() => setExpensetoggle(!expensetoggle)}>
-                <img className={`ml-2 cursor-pointer mt-1 transform transition-transform duration-300 ease-in-out ${expensetoggle ? "rotate-180" : "rotate-0"
+                <Image className={`ml-2 cursor-pointer mt-1 transform transition-transform duration-300 ease-in-out ${expensetoggle ? "rotate-180" : "rotate-0"
                   }`} src="/down_arrow.png" width={20} />
               </button>
 
