@@ -1,7 +1,6 @@
 "use client";
 import React from 'react'
 import { useState } from 'react'
-import Link from 'next/link';
 
 
 export default function AiInsights({ userData }) {
@@ -32,9 +31,6 @@ export default function AiInsights({ userData }) {
       <h1 className=" ml-5 text-3xl">AI Smart Insights</h1>
       <button className="bg-blue-600  ml-5  p-1 font-bold px-2.5 rounded-lg cursor-pointer mt-2  btn" onClick={getAiInsights}>{loading ? "Thinking..." : "Get Insights"}</button>
       <pre className="ml-5 mt-[10px] whitespace-pre-line">{aitext}</pre>
-      <Link href="/chatbot">
-        <button className="text-white split border mt-5 pl-2 pr-2 ml-5 cursor-pointer rounded-lg p-1 border-white bg-[#0000008f]">Get advice from our AI Counseller</button>
-      </Link>
     </div>
   )
 }
